@@ -1,4 +1,4 @@
-SISTEMA DE CADASTRO COM PYTHON
+SISTEMA DE REGISTRO CON PYTHON
 
-LINGUAGEM : PYTHON
-FOCO: sistema simples de cadastro em python com objetivo de cadastrar usuarios e lançar o nome deles para um arquivo .txt em formato de lista !!
+LENGUAJE: PYTHON
+ENFOQUE: Sistema de registro simple en Python que permite registrar usuarios y guardar sus nombres en un archivo .txt en formato de lista.
